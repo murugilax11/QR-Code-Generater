@@ -1,0 +1,41 @@
+   body{
+            background-color: lightgrey;
+          
+        }
+        #container{
+            width: 60vw;
+            height:50vh ;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            align-items: center;
+            position: absolute;
+            left: 20vw;
+            top: 25vh;
+
+        }
+        #con1{
+            width: 20vw;
+            height: 40vh;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+        button{
+            background-color: blueviolet;
+            color: white;
+        }
+       #con2{
+            width: 20vw;
+            height: 40vh;
+            background-color:rebeccapurple;
+            color: white;
+             display: flex;
+            flex-direction: column;
+            align-items: center;
+       }
+       #QR{
+        padding-top: 20px;
+       }
